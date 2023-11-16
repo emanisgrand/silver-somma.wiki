@@ -7,4 +7,5 @@
 | ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/fa7d0af9-83ea-4101-bf35-97265bf975a1)|
 | concept |
 | ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/a9f85a76-082d-4717-82ef-783f9bdbd525) |
+| ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/9a30ab5b-b200-4126-bade-39ea9ea35dbe) |
 
