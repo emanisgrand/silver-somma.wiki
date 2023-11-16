@@ -1,0 +1,8 @@
+## Mech Suits by @JoeyFunk 
+| [mech hands](https://github.com/users/emanisgrand/projects/3/views/1?pane=issue&itemId=44636165) |
+|  - |
+|![image](https://github.com/emanisgrand/silver-somma/assets/11033188/c4a497a2-6a8e-4ac8-8ee3-dc811432ff26) |
+| ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/936f3b78-52b7-4c64-be6e-551e4a0ea8d7) |
+| Suit Core |
+| ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/fa7d0af9-83ea-4101-bf35-97265bf975a1)|
+
