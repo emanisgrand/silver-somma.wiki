@@ -5,4 +5,6 @@
 | ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/936f3b78-52b7-4c64-be6e-551e4a0ea8d7) |
 | Suit Core |
 | ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/fa7d0af9-83ea-4101-bf35-97265bf975a1)|
+| Concept |
+| ![image](https://github.com/emanisgrand/silver-somma/assets/11033188/a9f85a76-082d-4717-82ef-783f9bdbd525) |
 
